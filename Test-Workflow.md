@@ -33,7 +33,7 @@ $ npm install
 ## Test each Task in a Story
 - Start the application on the branch and test each Task.
 - If the Task passes its test move it to 'Closed' and make a comment like `GTG`.
-- If the Task fails its test move it to 'New' and make a comment.
+- If the Task fails its test move it to 'New' and make a comment describing how to replicate the failure you experienced.
 
 ## Switch back to your main branch
 - When you are finished test switch back to master or development if you are brave.
