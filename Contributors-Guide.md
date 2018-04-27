@@ -41,6 +41,7 @@ Each top-level story will have a number of Tasks.
 
 ## Developers
 1. Developers can choose from stories that are:
+    - In the current sprint
     - Unblocked
     - All Tasks Unassigned
     - All Tasks in status "New"
