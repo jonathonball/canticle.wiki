@@ -42,8 +42,8 @@ Each top-level story will have a number of Tasks.
 ## Developers
 1. Developers can choose from stories that are:
     - Unblocked
-    - Unassigned
-    - Status "New"
+    - All Tasks Unassigned
+    - All Tasks in status "New"
 2. Assign each Task in the story to yourself and change each status to "In Progress".
 3. Update development from canticle's main github development branch
 4. Create branch off of development with an integer only title, same integer as the story number in tiaga.
@@ -66,7 +66,7 @@ Note: If testing for a story involves merging with development, another dev shou
 ## Testers
 1. Testers can choose from stories that are:
     * All tasks unassigned
-    * Status "Ready to Test"
+    * All tasks are status "Ready to Test"
 2. Assign each Task to yourself
 3. Open a shell and `cd` to your Canticle install directory
 4. Copy your database file (default `canticle.sql`) to a safe place
