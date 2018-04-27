@@ -5,7 +5,7 @@ This guide is for contributors to this project.  If you have a general issue wit
 The [backlog](https://tree.taiga.io/project/jonathonball-canticle/backlog) is where you create top-level user stories.  Each story should be a short description of a feature of Canticle. 
 
 Example story title:
-- "I can make the app hack SETI and confirm extraterrestrial life"
+* "I can make the app hack SETI and confirm extraterrestrial life"
 
 It's okay to be somewhat broad in the title, but it should still be a single unit of work.
 
@@ -14,28 +14,28 @@ It's okay to be somewhat broad in the title, but it should still be a single uni
 The Taskboard shows each story that is in the current sprint.  You can find a link to the Taskboard in the [backlog](https://tree.taiga.io/project/jonathonball-canticle/backlog).
 
 Example taskboard:
-- https://tree.taiga.io/project/jonathonball-canticle/taskboard/carnage-1?milestone=185157
+* https://tree.taiga.io/project/jonathonball-canticle/taskboard/carnage-1?milestone=185157
 
 ## This thing sucks
 If you find the Taskboard awkard you can avoid it entirely.  
-    - You can see each story in the current Sprint in the [backlog](https://tree.taiga.io/project/jonathonball-canticle/backlog)
-    - You can open the story in its own page directly from the [backlog](https://tree.taiga.io/project/jonathonball-canticle/backlog)
-        - In the story page you can manage its Tasks
+* You can see each story in the current Sprint in the [backlog](https://tree.taiga.io/project/jonathonball-canticle/backlog)
+  * You can open the story in its own page directly from the [backlog](https://tree.taiga.io/project/jonathonball-canticle/backlog)
+    * In the story page you can manage its Tasks
 
 ## What's essential?
 Top-level stories (also seen in the [backlog](https://tree.taiga.io/project/jonathonball-canticle/backlog)) are the leftmost column of the Taskboard.
-    - Top-level stories have:
-        * Detailed descriptions
-        * Have story points
-        * Have sub "Tasks" that serve as UATs
+- Top-level stories have:
+  * Detailed descriptions
+  * Have story points
+  * Have sub "Tasks" that serve as UATs
 
 Each top-level story will have a number of Tasks.      
-    - Tasks
-        * Tasks represent short user stories that serve as UATs
-        * Rarely have detailed descriptions
-        * Do not have story points
-        * Can be as simple as repeating the name of the top-level user story
-        * Starts in status new. (Second column of Taskboard) 
+- Tasks
+  * Tasks represent short user stories that serve as UATs
+  * Rarely have detailed descriptions
+  * Do not have story points
+  * Can be as simple as repeating the name of the top-level user story
+  * Starts in status new. (Second column of Taskboard) 
 
 # Workflow
 
